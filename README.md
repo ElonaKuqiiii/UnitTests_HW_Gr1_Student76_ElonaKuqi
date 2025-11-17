@@ -129,3 +129,44 @@ Pikët vlejnë vetëm në intervalin [0, 100].
 ---
 
 # 📁 Strukturë e projektit
+/MyFunctions
+T01_IsValidEmail.h / .cpp
+T02_CalculateShipping.h / .cpp
+T03_ContainsBadWords.h / .cpp
+T04_PassedExam.h / .cpp
+T05_IsStrongPassword.h / .cpp
+
+/MyFunctionsTests
+T01_IsValidEmailTests.cpp
+T02_CalculateShippingTests.cpp
+T03_ContainsBadWordsTests.cpp
+T04_PassedExamTests.cpp
+T05_IsStrongPasswordTests.cpp
+
+pch.h
+pch.cpp
+
+# ▶️ Si të ekzekutosh testet
+1. Hap **Visual Studio**
+2. Build → **Rebuild Solution**
+3. Test → **Run All Tests**
+4. Shiko rezultatet në **Test Explorer**
+
+---
+
+# ✔️ Përfundim
+Ky repository demonstron:
+- implementime të sakta dhe robuste të funksioneve algoritmike
+- përdorim korrekt dhe të avancuar të GoogleTest
+- testime bazë + parametrizuara + fixtures
+- menaxhim të strukturës së projekteve për testim profesional
+
+Të gjitha testet kalojnë me sukses.
+
+
+👩‍💻 Rreth meje
+
+Elona Kuqi,N=76;
+Studente në vitin e dytë në programin Inxhinieri Kompjuterike dhe Softuerike,
+Universiteti i Prishtinës – Fakulteti i Inxhinierisë Elektrike dhe Kompjuterike (FIEK).
+Lenda:Testim Softueri
